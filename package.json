@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node --check app.js && node --check server.mjs",
     "start": "node server.mjs"
   }
 }

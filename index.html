@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>.NET Anatomy</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main id="landing" class="landing">
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-shade"></div>
+      <nav class="landing-nav">
+        <div class="brand-mark"><span></span>.NET ANATOMY</div>
+        <button id="nav-beginner" class="ghost-btn">Beginner Mode</button>
+      </nav>
+      <section class="hero-copy">
+        <p class="eyebrow">Stop memorizing .NET. See how it works.</p>
+        <h1>.NET ANATOMY</h1>
+        <p class="hero-subtitle">See .NET. Understand .NET. Build with .NET.</p>
+        <p class="hero-text">Explore the complete .NET ecosystem through an interactive model, from fresher fundamentals to modern AI integration.</p>
+        <div class="hero-actions">
+          <button id="enter-app" class="primary-btn">Explore .NET</button>
+          <button id="start-beginner" class="secondary-btn">Start as a Beginner</button>
+        </div>
+      </section>
+      <div class="hero-status">
+        <span>Runtime</span>
+        <b>CLR</b>
+        <span>Request</span>
+        <b>Trace Ready</b>
+        <span>Learning Path</span>
+        <b>Fresher + AI</b>
+      </div>
+    </main>
+
+    <main id="app" class="app is-hidden">
+      <header class="topbar">
+        <button id="home-button" class="brand-button" title="Return to landing">
+          <span class="brand-dot"></span>
+          .NET ANATOMY
+        </button>
+        <div class="search-wrap">
+          <input id="search-input" type="search" placeholder="Search GC, DI, async, RAG, Agent, Embeddings..." autocomplete="off" />
+          <div id="search-results" class="search-results" role="listbox"></div>
+        </div>
+        <label class="toggle">
+          <input id="beginner-toggle" type="checkbox" checked />
+          <span></span>
+          Beginner Mode
+        </label>
+      </header>
+
+      <aside class="sidebar">
+        <div class="panel-title">Explore</div>
+        <button class="nav-item active" data-view="ecosystem">.NET Ecosystem</button>
+        <button class="nav-item" data-view="csharp">C# Anatomy</button>
+        <button class="nav-item" data-view="runtime">Runtime</button>
+        <button class="nav-item" data-view="memory">Memory</button>
+        <button class="nav-item" data-view="aspnet">ASP.NET Core</button>
+        <button class="nav-item" data-view="efcore">EF Core</button>
+        <button class="nav-item" data-view="architecture">Architecture</button>
+        <button class="nav-item" data-view="path">Start Here</button>
+        <button class="nav-item" data-view="ai-upgrade">AI Upgrade</button>
+        <button class="nav-item" data-view="project">Build a Real App</button>
+      </aside>
+
+      <section class="stage">
+        <canvas id="scene-canvas"></canvas>
+        <div id="hover-card" class="hover-card is-hidden"></div>
+        <div class="scene-label">
+          <b id="scene-title">Complete .NET Application</b>
+          <span id="scene-subtitle">Connected layers from application entry points to deployment.</span>
+        </div>
+        <div id="mode-panel" class="mode-panel"></div>
+      </section>
+
+      <aside class="learning-panel">
+        <div class="panel-title">Selected Component</div>
+        <div id="component-panel"></div>
+      </aside>
+
+      <footer class="toolbar">
+        <button id="reset-view" title="Reset view">Reset</button>
+        <button id="toggle-layers" title="Hide or show layers">Layers</button>
+        <button id="explode-view" title="Exploded view">Explode</button>
+        <button id="trace-request" title="Trace request">Trace Request</button>
+        <button id="isolate-selected" title="Isolate selected">Isolate</button>
+        <label class="speed-control">
+          <span>Speed</span>
+          <input id="trace-speed" type="range" min="0.4" max="2" step="0.1" value="1" />
+        </label>
+        <div class="trace-controls">
+          <button id="trace-play">Play</button>
+          <button id="trace-pause">Pause</button>
+          <button id="trace-replay">Replay</button>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
